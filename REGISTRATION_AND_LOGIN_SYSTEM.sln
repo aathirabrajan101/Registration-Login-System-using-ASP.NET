@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.36602.28
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "REGISTRATION_AND_LOGIN_SYSTEM", "REGISTRATION_AND_LOGIN_SYSTEM\REGISTRATION_AND_LOGIN_SYSTEM.csproj", "{79785A05-9ABA-44E0-A48F-073A1FCC04BB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{79785A05-9ABA-44E0-A48F-073A1FCC04BB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{79785A05-9ABA-44E0-A48F-073A1FCC04BB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{79785A05-9ABA-44E0-A48F-073A1FCC04BB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{79785A05-9ABA-44E0-A48F-073A1FCC04BB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {972780E9-5A25-4F7D-A1C4-12637A4756A8}
+	EndGlobalSection
+EndGlobal

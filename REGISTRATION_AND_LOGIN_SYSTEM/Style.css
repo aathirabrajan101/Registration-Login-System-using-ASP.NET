@@ -1,0 +1,26 @@
+﻿body {
+    background: linear-gradient(to right, #6a11cb, #2575fc);
+    font-family: Arial;
+}
+
+.card {
+    width: 350px;
+    margin: 100px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px gray;
+}
+
+input, button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+}
+
+button {
+    background: #2575fc;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
